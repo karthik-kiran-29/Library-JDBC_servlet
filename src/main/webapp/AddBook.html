@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Add Book</title>
+</head>
+<body>
+	<h1>Add Book</h1>
+	<form action="MainServlet" method="post">
+		<h2 style="display:flex;flex-direction:column;width:30%">
+			<label for="isbn">ISBN Number</label>
+			<input name="isbn" id="isbn" type="text"/>
+			<label for="bookname">Book Name:</label>
+			<input name="BookName" id="bookname" type="text"/>
+			<label for="booktype">Book Type:</label>
+			<select name="BookType" id="booktype" type="text">
+				<option value="G">General</option>
+				<option value="T">Technical</option>
+			</select>
+			<label for="authorname">Author Name:</label>
+			<select name="AuthorName" id="authorname" type="text">
+				<option value="Karthik">Karthik</option>
+				<option value="Kiran">Kiran</option>
+				<option value="Robin Sharma">Robin Sharma</option>
+			</select>
+			<label for="cost">Book Cost:</label>
+			<input name="BookCost" id="cost" type="number"/>
+			<button type="submit"  name="operation" value="add">Submit</button>
+		</h2>
+	</form>
+</body>
+</html>
